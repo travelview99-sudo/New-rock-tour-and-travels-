@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Rock Tour & Travels</title>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+header { background: #0056b3; color: white; padding: 20px 0; text-align: center; }
+nav { background: #333; color: white; text-align: center; padding: 10px 0; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+.hero { background: url('hero_travel.jpg') no-repeat center center; background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); }
+.container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+.services-grid { display: flex; gap: 30px; margin-top: 30px; }
+.service-box { flex: 1; background: #f4f4f4; padding: 20px; border-radius: 8px; text-align: center; }
+.marquee-container { background: #ffcc00; color: #333; padding: 10px 0; overflow: hidden; white-space: nowrap; font-weight: bold; }
+.marquee-text { display: inline-block; animation: marquee 15s linear infinite; }
+@keyframes marquee { 0% { transform: translate(100%, 0); } 100% { transform: translate(-100%, 0); } }
+form { background: #f9f9f9; padding: 20px; border-radius: 5px; max-width: 500px; margin-top: 20px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input[type="text"], input[type="email"], textarea { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+button { background-color: #0056b3; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background-color: #004494; }
+footer { background: #333; color: white; text-align: center; padding: 20px 0; margin-top: 40px; }
+</style>
+</head>
+<body>
+<header><h1>New Rock Tour & Travels</h1></header>
+<div class="marquee-container"><div class="marquee-text">Special Highlights: Srinagar - Dal Lake | Gulmarg - Gondola Rides | Sonamarg - Glaciers | Gurez Valley | Ladakh Adventures</div></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#destinations">Destinations</a>
+<a href="#gallery">Gallery</a>
+<a href="#packages">Packages</a>
+<a href="#contact">Contact Us</a>
+</nav>
+<div class="hero">Explore Your Dream Destinations</div>
+<div class="container">
+<h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 20px;">Welcome to New Rock Tour & Travels</h2>
+<p style="text-align: center; font-size: 1.2rem; color: #666;">Your trusted partner for unforgettable journeys. Explore our curated tours and create memories that last a lifetime.</p>
+<h2 id="destinations">Our Destinations</h2>
+<div class="services-grid">
+<div class="service-box"><h3>Custom Itineraries</h3><p>Tailored travel plans designed specifically to match your interests and preferences.</p></div>
+<div class="service-box"><h3>Guided Tours</h3><p>Expert local guides to ensure you experience the best of every destination.</p></div>
+<div class="service-box"><h3>Seamless Booking</h3><p>Hassle-free reservations for accommodations, transport, and excursions.</p></div>
+</div>
+<h2 id="packages">Our Packages</h2>
+<p>Explore our best packages starting at just ₹899 per person.</p>
+<h2 id="contact">Contact Us</h2>
+<form action="https://formsubmit.co/travelview99@gmail.com" method="POST">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://yourwebsite.com/thankyou.html">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="4" required></textarea>
+<button type="submit">Submit Inquiry</button>
+</form>
+</div>
+<footer><p>&copy; 2026 New Rock Tour & Travels. All Rights Reserved.</p></footer>
+</body>
+</html>
